@@ -72,10 +72,7 @@ To document REST API endpoints for managing user operations.
 
 User guide sample: [user\_guide\_project](https://docs.google.com/document/d/12a_pHu9jCsQVHsE1MdOclwXiDM0F7-vqli3pXTTHAPg/edit?usp=sharing)
 
-## 
-
 ## 📞 CONTACT
 
-📧 Email: sindhusudapudi@gmail.com
-
-🔗 LinkedIn: www.linkedin.com/in/sindhu-udapudi-b4a88a1b9  
+📧 Email: sindhusudapudi@gmail.com  
+🔗 LinkedIn: [linkedin.com/in/sindhu-udapudi-b4a88a1b9](https://www.linkedin.com/in/sindhu-udapudi-b4a88a1b9/)  
